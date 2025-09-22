@@ -1,0 +1,39 @@
+*{
+    list-style: none;
+}
+.ul{
+    display: flex;
+    justify-content: space-around;
+}
+.центер{
+    margin-top: 100px;
+    text-align: center;
+}
+.квадрат{
+background-color: brown;
+    width: 400px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.кварат2{
+background-color: brown;
+
+    width: 400px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.redOtasi{
+    display: flex;
+justify-content: space-around;
+}
+.uh{
+     display: flex;
+    justify-content: space-around;
+    margin-top: 200px;
+}
